@@ -30,3 +30,26 @@ coverage/
 # temp
 tmp/
 temp/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+*.log
+
+# angular cache / build metadata
+.angular/cache/
+*.tsbuildinfo
+
+# IDEs
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.tmp
+*.temp
+*.bak
+*.orig

@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# angular
+.angular/
+dist/
+
+# logs
+npm-debug.log
+yarn-error.log
+
+# env
+.env
+
+# vscode
+.vscode/
+
+# mac
+.DS_Store
+
+# windows
+Thumbs.db
+
+# coverage
+coverage/
+
+# cache
+.cache/
+
+# temp
+tmp/
+temp/
